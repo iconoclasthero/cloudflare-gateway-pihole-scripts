@@ -313,6 +313,7 @@ angelfire.com
 anidex.moe
 anime-tracker.aruku.kro.kr
 aniview.com
+announce.augrains.com
 announce.sktorrent.eu
 announcements.vizio.com
 anrdoezrs.net
@@ -5482,6 +5483,7 @@ stadtsparkasse-schmallenberg.de
 stadtsparkasse-schwalmstadt.de
 stadtsparkasse-versmold.de
 staging.plex.tv
+stairs.lat
 stanbicibtcbank.com
 standardbank.co.za
 standardchartered.com.tw
@@ -5659,6 +5661,8 @@ tdcanadatrust.com
 tdjt.cz
 te.technical-service.net
 team-rec.jp
+teams.cloud.microsoft
+teams.microsoft.com
 teb.com.tr
 teba-kreditbank.de
 tech1-cdn.com
@@ -5820,18 +5824,21 @@ tracker.acgnx.se
 tracker.adgk.net
 tracker.aletorrenty.pl
 tracker.ali213.net
+tracker.alt.cx
 tracker.altrosky.nl
 tracker.anirena.com
 tracker.anonwebz.xyz
 tracker.army
 tracker.aruku.ovh
 tracker.auctor.tv
+tracker.augrains.com
 tracker.baltracker.net
 tracker.beeimg.com
 tracker.birkenwald.de
 tracker.bittor.pw
 tracker.bittorrent.am
 tracker.blacksparrowmedia.net
+tracker.bluefrog.pw
 tracker.breizh.pm
 tracker.bt-hash.com
 tracker.bt4g.com
@@ -5940,6 +5947,7 @@ tracker.puvvadi.net
 tracker.qingwapt.org
 tracker.qu.ax
 tracker.renfei.net
+tracker.run.place
 tracker.sbsub.com
 tracker.sela.st
 tracker.shkinev.me
