@@ -864,6 +864,7 @@ br4.in
 bradesco.com.br
 brahe.apptimize.com
 branch.io
+brandnewday.nl
 bravia.dl.playstation.net
 brde.com.br
 brdoffice.ro
@@ -1297,6 +1298,7 @@ crashlytics.com
 crashlyticsreports-pa.googleapis.com
 credicard.com.br
 credit-agricole.fr
+credit-agricole.ua
 credit-suisse.com
 credit365.ua
 creditbank.com
@@ -1455,6 +1457,7 @@ ddp.net
 de.ioam.de
 debugbear.com
 def-vef.xboxlive.com
+degiro.nl
 degussa-bank.de
 deine-volksbank.de
 delivery.vidible.tv
@@ -2919,6 +2922,7 @@ klarna.com
 klclick.com
 klik.poba.hr
 klikbca.com
+knab.nl
 koisea.com
 kokobank.com
 kolankoalastree.newtrackon.co.nz
@@ -3732,7 +3736,6 @@ online.citadele.lv
 online.citi.com
 online.citi.eu
 online.cosmosbank.in
-online.credit-agricole.ua
 online.cutx.org
 online.demirbank.kg
 online.dfcc.lk
